@@ -1,0 +1,326 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&family=Titillium+Web:wght@300;400;600;700&family=Tulpen+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #11182a;
+    color: #E7E1F0;
+    font-family: "Kdam Thmor Pro";
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #551164;
+    padding: 20px 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-family: "Tulpen One";
+    font-size: 80px;
+    text-decoration: none;
+}
+
+.gp-cabecalho {
+    display: flex;
+    gap: 50px;
+}
+
+.links-cabecalho {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* Página inicial */
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 5%;
+    gap: 40px;
+}
+
+.cont-intro {
+    width: 50%;
+}
+
+.titulo {
+    color: white;
+    font-size: 42px;
+}
+
+.titulo-rosa {
+    color: #ea3a94;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.texto {
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.botao {
+    width: 190px;
+    text-align: center;
+    border: 2px solid #ea3a94;
+    border-radius: 8px;
+    margin-top: 25px;
+    padding: 10px;
+}
+
+.botao a {
+    color: white;
+    text-decoration: none;
+    font-family: "Titillium Web";
+}
+
+.imagem-pc {
+    width: 40%;
+}
+
+.imagem-pc img {
+    width: 100%;
+}
+
+.beneficios {
+    padding: 40px 5%;
+}
+
+.beneficios h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.grupo {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    width: 25%;
+    border: 1px solid #ea3a94;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.card h3 {
+    color: #ea3a94;
+    margin-bottom: 10px;
+}
+
+/* Página Sobre */
+.sobre {
+    padding: 50px 7%;
+}
+
+.sobre-parte {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 30px 0;
+}
+
+.sobre-texto {
+    width: 55%;
+}
+
+.sobre-texto h1,
+.sobre-texto h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.sobre-imagem {
+    width: 40%;
+    border-radius: 10px;
+}
+
+.compromisso {
+    width: 40%;
+    font-size: 32px;
+    color: #ea3a94;
+}
+
+/* Página Produtos */
+.produtos {
+    padding: 50px 5%;
+}
+
+.topo-produtos {
+    text-align: center;
+}
+
+.topo-produtos h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.busca {
+    width: 50%;
+    padding: 12px;
+    border: 1px solid #ea3a94;
+    border-radius: 8px;
+    font-size: 17px;
+}
+
+.atalhos {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.atalhos a {
+    color: white;
+    text-decoration: none;
+}
+
+.lista-produtos {
+    margin-top: 45px;
+}
+
+.lista-produtos h2,
+.categorias h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.grupo-produtos {
+    display: flex;
+    gap: 20px;
+}
+
+.produto {
+    width: 33%;
+    background-color: #f4f1f5;
+    color: #353036;
+    border-radius: 10px;
+    padding-bottom: 20px;
+    overflow: hidden;
+}
+
+.produto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.produto h3,
+.produto p {
+    margin: 12px;
+}
+
+.produto a {
+    display: inline-block;
+    background-color: #551164;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    margin: 5px 12px;
+    border-radius: 5px;
+}
+
+.categorias {
+    margin-top: 50px;
+}
+
+.categorias p {
+    display: inline-block;
+    border: 1px solid #ea3a94;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin: 5px;
+}
+
+/* Rodapé */
+.rodape {
+    background-color: #551164;
+    padding: 30px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-rodape {
+    font-family: "Tulpen One";
+    font-size: 50px;
+}
+
+.endereco-rodape {
+    font-size: 16px;
+}
+
+.redes {
+    text-align: right;
+}
+
+.redes img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    margin: 10px 0 0 10px;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 800px) {
+    .cabecalho,
+    .main,
+    .sobre-parte,
+    .rodape {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .gp-cabecalho {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .cont-intro,
+    .imagem-pc,
+    .sobre-texto,
+    .sobre-imagem,
+    .compromisso,
+    .busca {
+        width: 100%;
+    }
+
+    .grupo,
+    .grupo-produtos {
+        flex-direction: column;
+    }
+
+    .card,
+    .produto {
+        width: 100%;
+    }
+
+    .titulo {
+        font-size: 32px;
+    }
+
+    .logo {
+        font-size: 65px;
+    }
+
+    .redes {
+        text-align: center;
+    }
+}

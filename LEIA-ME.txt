@@ -1,0 +1,11 @@
+CALANGOTECH
+
+Arquivos:
+- index.html: página inicial
+- produtos.html: página de produtos
+- about.html: página sobre
+- style.css: aparência do site
+- imagens: imagens usadas nas páginas
+
+Para abrir o site, extraia o ZIP e abra o arquivo index.html no navegador.
+Não retire a pasta imagens do projeto.
